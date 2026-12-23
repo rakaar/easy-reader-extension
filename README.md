@@ -14,3 +14,7 @@ While reading neuroscience papers, I often swtich between multiple tabs - one ta
 ## Journals
 1. Nature: Figures, Methods, References
 2. Science: Figures, References 
+
+## Package for the Chrome Web Store
+
+Update the version in `manifest.json` and run `npm run package` from the project root with Node.js and the `zip` command installed. Upload the ZIP from `dist/` to the existing Easy Paper Reader listing. The package contains only the manifest and its content scripts. No npm dependencies are needed.
